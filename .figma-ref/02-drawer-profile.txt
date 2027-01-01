@@ -1,0 +1,233 @@
+<FRAME> [1440x1200] Home/Drawer-01-Profile
+  <FRAME> [1440x1200] Dashboard/Background
+    <FRAME> [1440x80] Navigation/Header
+      <FRAME> [169x42] Brand/Logo
+        <VECTOR> [38x42] Brand/Durian outline
+        <VECTOR> [38x18] Brand/Graduation cap
+        [TEXT] '小榴' font=Noto Sans SC/700/22
+        [TEXT] 'AI 留学助手' font=Noto Sans SC/400/13
+      <FRAME> [307x32] Navigation/Links
+        [TEXT] '申请看板' font=Noto Sans SC/700/14
+        <RECTANGLE> [1x20] Navigation/Divider
+        <FRAME> [98x32] Account/Profile
+          <FRAME> [32x32] Account/Avatar
+            [TEXT] '林' font=Noto Sans SC/700/14
+          [TEXT] '个人中心' font=Noto Sans SC/400/14
+        [TEXT] '退出登录' font=Noto Sans SC/400/14
+    <FRAME> [1440x142] Dashboard/Welcome
+      <FRAME> [420x74] Welcome/Copy
+        [TEXT] '林予安，申请之路，稳步向前。' font=Noto Sans SC/700/30
+        [TEXT] '2027 秋季入学 · 英国硕士 · Human-Computer Interaction' font=Noto Sans SC/400/14
+      <FRAME> [153x54] Welcome/Season
+        <FRAME> [133x28] Badge/active
+          [TEXT] '◐ 2027 FALL 申请季' font=Noto Sans SC/700/12
+        [TEXT] '上次更新：2026.10.16 14:32' font=Noto Sans SC/400/12
+    <FRAME> [1440x326] Dashboard/Progress
+      <FRAME> [1344x28] Progress/Heading
+        <FRAME> [246x28] Progress/Title
+          [TEXT] '我的申请进程' font=Noto Sans SC/700/20
+          [TEXT] '已完成 1 / 6 个阶段' font=Noto Sans SC/400/13
+        [TEXT] '点击任意节点，查看或继续该阶段 →' font=Noto Sans SC/400/12
+      <FRAME> [1344x214] Progress/Track
+        <FRAME> [214x214] Step/Node
+          <FRAME> [178x30] Step/Marker
+            <FRAME> [30x30] Step/Number
+              [TEXT] '✓' font=Noto Sans SC/700/14
+            <FRAME> [18x18] user-round
+              <VECTOR> [12x14] Vector
+          [TEXT] '个人背景信息录入' font=Noto Sans SC/700/14
+          [TEXT] '建立完整的申请档案' font=Noto Sans SC/400/12
+          <FRAME> [68x28] Badge/done
+            [TEXT] '✓ 已完成' font=Noto Sans SC/700/12
+        <FRAME> [216x214] Step/Node
+          <FRAME> [180x30] Step/Marker
+            <FRAME> [30x30] Step/Number
+              [TEXT] '02' font=Noto Sans SC/700/14
+            <FRAME> [18x18] messages-square
+              <VECTOR> [15x15] Vector
+          [TEXT] 'AI 多轮背景访谈' font=Noto Sans SC/700/14
+          [TEXT] '挖掘经历与申请动机' font=Noto Sans SC/400/12
+          <FRAME> [71x28] Badge/active
+            [TEXT] '◐ 进行中' font=Noto Sans SC/700/12
+        <FRAME> [214x214] Step/Node
+          <FRAME> [178x30] Step/Marker
+            <FRAME> [30x30] Step/Number
+              [TEXT] '03' font=Noto Sans SC/700/14
+            <FRAME> [18x18] list-filter
+              <VECTOR> [15x11] Vector
+          [TEXT] 'AI 生成冲/稳/保选校方案' font=Noto Sans SC/700/14
+          [TEXT] '明确适合你的申请组合' font=Noto Sans SC/400/12
+          <FRAME> [71x28] Badge/idle
+            [TEXT] '○ 未开始' font=Noto Sans SC/700/12
+        <FRAME> [214x214] Step/Node
+          <FRAME> [178x30] Step/Marker
+            <FRAME> [30x30] Step/Number
+              [TEXT] '04' font=Noto Sans SC/700/14
+            <FRAME> [18x18] school
+              <VECTOR> [15x14] Vector
+          [TEXT] '院校详情查看与收藏' font=Noto Sans SC/700/14
+          [TEXT] '了解项目，收集心仪院校' font=Noto Sans SC/400/12
+          <FRAME> [71x28] Badge/idle
+            [TEXT] '○ 未开始' font=Noto Sans SC/700/12
+        <FRAME> [214x214] Step/Node
+          <FRAME> [178x30] Step/Marker
+            <FRAME> [30x30] Step/Number
+              [TEXT] '05' font=Noto Sans SC/700/14
+            <FRAME> [18x18] file-pen-line
+              <VECTOR> [14x15] Vector
+          [TEXT] '文书撰写 & AI 文书润色' font=Noto Sans SC/700/14
+          [TEXT] '让经历成为有力的表达' font=Noto Sans SC/400/12
+          <FRAME> [71x28] Badge/idle
+            [TEXT] '○ 未开始' font=Noto Sans SC/700/12
+        <FRAME> [214x214] Step/Node
+          <FRAME> [178x30] Step/Marker
+            <FRAME> [30x30] Step/Number
+              [TEXT] '06' font=Noto Sans SC/700/14
+            <FRAME> [18x18] list-checks
+              <VECTOR> [14x11] Vector
+          [TEXT] '申请材料清单跟踪' font=Noto Sans SC/700/14
+          [TEXT] '逐项准备，不漏关键材料' font=Noto Sans SC/400/12
+          <FRAME> [71x28] Badge/idle
+            [TEXT] '○ 未开始' font=Noto Sans SC/700/12
+      <FRAME> [1344x20] Progress/Summary
+        <FRAME> [240x4] Progress/Rail
+          <RECTANGLE> [40x4] Progress/Fill
+        [TEXT] '当前：背景访谈 · 已完成 3 / 5 轮，继续聊聊你的研究兴趣。' font=Noto Sans SC/400/12
+    <FRAME> [1440x436] Dashboard/Overview
+      <FRAME> [1344x245] Overview/Columns
+        <FRAME> [600x245] Overview/Current
+          <FRAME> [600x245] Card/Surface
+            [TEXT] '继续背景访谈，发现你的独特优势' font=Noto Sans SC/700/18
+            <FRAME> [177x28] Task/Meta
+              <FRAME> [82x28] Badge/active
+                [TEXT] '◐ STEP 02' font=Noto Sans SC/700/12
+              [TEXT] '预计还需 5 分钟' font=Noto Sans SC/400/12
+            [TEXT] '已了解你的学术背景与实习经历。接下来聊聊：为什么选择人机交互，以及你希望解决什么问题？' font=Noto Sans SC/400/14
+            <FRAME> [552x42] Task/Action
+              <FRAME> [138x42] Button/primary
+                <FRAME> [18x18] arrow-right
+                  <VECTOR> [11x11] Vector
+                [TEXT] '继续 AI 访谈' font=Noto Sans SC/700/14
+              [TEXT] '你的回答会自动保留' font=Noto Sans SC/400/12
+        <FRAME> [724x240] Overview/Assessment
+          <FRAME> [724x240] Card/Surface
+            [TEXT] '最近 AI 评估' font=Noto Sans SC/700/18
+            <FRAME> [676x28] Assessment/Meta
+              <FRAME> [83x28] Badge/active
+                [TEXT] '◐ 初步观察' font=Noto Sans SC/700/12
+              [TEXT] '10.16 更新' font=Noto Sans SC/400/12
+            [TEXT] '计算机背景 + 用户研究实习，已形成清晰的 HCI 交叉优势。建议补充项目中的具体研究方法与可核实的成果证据。' font=Noto Sans SC/400/14
+            <RECTANGLE> [676x1] Divider/Rule
+            [TEXT] '基于已保存资料的初步观察；访谈结束后生成完整背景评估，当前尚未解锁正式选校方案。' font=Noto Sans SC/400/12
+      <FRAME> [1344x143] Card/Surface
+        <FRAME> [1296x31] Todo/Header
+          [TEXT] '接下来要做' font=Noto Sans SC/700/18
+          [TEXT] '3 项待办 · 按当前优先级排序' font=Noto Sans SC/400/12
+        <FRAME> [1296x48] Todo/List
+          <FRAME> [413x48] Todo/Item
+            <RECTANGLE> [18x18] Todo/Checkbox
+            <FRAME> [383x48] Todo/Content
+              [TEXT] '完成研究兴趣与职业目标访谈' font=Noto Sans SC/700/13
+              [TEXT] '今天 · 优先处理' font=Noto Sans SC/400/12
+          <FRAME> [413x48] Todo/Item
+            <RECTANGLE> [18x18] Todo/Checkbox
+            <FRAME> [383x48] Todo/Content
+              [TEXT] '补充可用性测试项目成果' font=Noto Sans SC/700/13
+              [TEXT] '访谈后 · 整理可核实的成果证据' font=Noto Sans SC/400/12
+          <FRAME> [413x48] Todo/Item
+            <RECTANGLE> [18x18] Todo/Checkbox
+            <FRAME> [383x48] Todo/Content
+              [TEXT] '准备英文成绩单扫描件' font=Noto Sans SC/700/13
+              [TEXT] '材料预准备 · 暂无截止日期' font=Noto Sans SC/400/12
+    <FRAME> [1440x60] Dashboard/Footer
+      [TEXT] '小榴 AI · 把复杂申请，变成清晰的下一步' font=Noto Sans SC/400/12
+      [TEXT] 'AI 建议仅供参考，请以院校官网要求为准。' font=Noto Sans SC/400/12
+  <RECTANGLE> [1440x1200] Overlay/Mask
+  <FRAME> [760x1200] Drawer/Panel
+    <FRAME> [760x112] Drawer/Header
+      <FRAME> [696x22] Header/Meta
+        [TEXT] '申请流程 / STEP 01' font=Noto Sans SC/400/12
+        <FRAME> [22x22] x
+          <VECTOR> [11x11] Vector
+      <FRAME> [696x34] Header/Title
+        [TEXT] '个人背景信息录入' font=Noto Sans SC/700/24
+        <FRAME> [68x28] Badge/done
+          [TEXT] '✓ 已完成' font=Noto Sans SC/700/12
+    <FRAME> [760x1006] Drawer/Content
+      <FRAME> [696x48] Notice/Information
+        <FRAME> [16x16] info
+          <VECTOR> [13x13] Vector
+        [TEXT] '背景档案已完成 · 最近保存于 2026.10.16 14:20。更新资料后，后续 AI 评估需重新确认。' font=Noto Sans SC/400/12
+      <FRAME> [696x28] Section/Heading
+        [TEXT] '基本信息' font=Noto Sans SC/700/20
+        [TEXT] '* 为必填项' font=Noto Sans SC/400/12
+      <FRAME> [696x74] Profile/Identity
+        <FRAME> [338x74] Input/default
+          [TEXT] '姓名 *' font=Noto Sans SC/700/13
+          <FRAME> [338x44] Input/Control
+            [TEXT] '林予安' font=Noto Sans SC/400/14
+        <FRAME> [338x74] Input/default
+          [TEXT] '联系邮箱 *' font=Noto Sans SC/700/13
+          <FRAME> [338x44] Input/Control
+            [TEXT] 'yuyan.lin@example.com' font=Noto Sans SC/400/14
+      <FRAME> [696x74] Profile/Target
+        <FRAME> [338x74] Input/default
+          [TEXT] '申请国家 / 地区 *' font=Noto Sans SC/700/13
+          <FRAME> [338x44] Input/Control
+            [TEXT] '英国' font=Noto Sans SC/400/14
+        <FRAME> [338x74] Input/default
+          [TEXT] '入学时间 / 学位 *' font=Noto Sans SC/700/13
+          <FRAME> [338x44] Input/Control
+            [TEXT] '2027 秋季 / 授课型硕士' font=Noto Sans SC/400/14
+      <RECTANGLE> [696x1] Divider/Rule
+      <FRAME> [696x28] Section/Heading
+        [TEXT] '教育与语言背景' font=Noto Sans SC/700/20
+      <FRAME> [696x74] Profile/Education
+        <FRAME> [338x74] Input/default
+          [TEXT] '本科院校 *' font=Noto Sans SC/700/13
+          <FRAME> [338x44] Input/Control
+            [TEXT] '华东理工大学' font=Noto Sans SC/400/14
+        <FRAME> [338x74] Input/default
+          [TEXT] '本科专业 *' font=Noto Sans SC/700/13
+          <FRAME> [338x44] Input/Control
+            [TEXT] '计算机科学与技术' font=Noto Sans SC/400/14
+      <FRAME> [696x74] Profile/Scores
+        <FRAME> [221x74] Input/default
+          [TEXT] 'GPA / 满分 *' font=Noto Sans SC/700/13
+          <FRAME> [221x44] Input/Control
+            [TEXT] '3.60 / 4.00' font=Noto Sans SC/400/14
+        <FRAME> [221x74] Input/default
+          [TEXT] '预计毕业' font=Noto Sans SC/700/13
+          <FRAME> [221x44] Input/Control
+            [TEXT] '2027 年 6 月' font=Noto Sans SC/400/14
+        <FRAME> [221x74] Input/default
+          [TEXT] 'IELTS' font=Noto Sans SC/700/13
+          <FRAME> [221x44] Input/Control
+            [TEXT] '7.0（单项 ≥ 6.5）' font=Noto Sans SC/400/14
+      <RECTANGLE> [696x1] Divider/Rule
+      <FRAME> [696x28] Section/Heading
+        [TEXT] '申请偏好与经历' font=Noto Sans SC/700/20
+      <FRAME> [696x74] Profile/Preferences
+        <FRAME> [338x74] Input/default
+          [TEXT] '意向专业 *' font=Noto Sans SC/700/13
+          <FRAME> [338x44] Input/Control
+            [TEXT] 'Human-Computer Interaction' font=Noto Sans SC/400/14
+        <FRAME> [338x74] Input/default
+          [TEXT] '年度总预算' font=Noto Sans SC/700/13
+          <FRAME> [338x44] Input/Control
+            [TEXT] '35–45 万人民币' font=Noto Sans SC/400/14
+      <FRAME> [696x126] Input/default
+        [TEXT] '项目 / 实习经历' font=Noto Sans SC/700/13
+        <FRAME> [696x96] Input/Control
+          [TEXT] '校园无障碍导航项目：负责用户访谈与可用性测试；互联网产品研究实习 3 个月，参与访谈 12 位用户并归纳体验问题。' font=Noto Sans SC/400/14
+      <FRAME> [696x28] Profile/Completion
+        <FRAME> [68x28] Badge/done
+          [TEXT] '✓ 已完成' font=Noto Sans SC/700/12
+        [TEXT] '核心资料已齐全，下一步继续 AI 多轮背景访谈。' font=Noto Sans SC/400/12
+    <FRAME> [760x82] Drawer/Footer
+      [TEXT] '仅静态设计 · 未接交互' font=Noto Sans SC/400/12
+      <FRAME> [224x42] Footer/Actions
+        <FRAME> [92x42] Button/secondary
+          [TEXT] '取消修改' font=Noto Sans SC/700/14
+        <FRAME> [120x42] Button/primary
+          [TEXT] '保存背景信息' font=Noto Sans SC/700/14

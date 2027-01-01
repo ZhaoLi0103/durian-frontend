@@ -1,0 +1,111 @@
+<FRAME> [1440x1377] Home/Essay-Workspace
+  <FRAME> [1440x80] Navigation/Header
+    <FRAME> [169x42] Brand/Logo
+      <VECTOR> [38x42] Brand/Durian outline
+      <VECTOR> [38x18] Brand/Graduation cap
+      [TEXT] '小榴' font=Noto Sans SC/700/22
+      [TEXT] 'AI 留学助手' font=Noto Sans SC/400/13
+    <FRAME> [307x32] Navigation/Links
+      [TEXT] '申请看板' font=Noto Sans SC/700/14
+      <RECTANGLE> [1x20] Navigation/Divider
+      <FRAME> [98x32] Account/Profile
+        <FRAME> [32x32] Account/Avatar
+          [TEXT] '林' font=Noto Sans SC/700/14
+        [TEXT] '个人中心' font=Noto Sans SC/400/14
+      [TEXT] '退出登录' font=Noto Sans SC/400/14
+  <FRAME> [1440x227] Workspace/Header
+    <FRAME> [204x22] Workspace/Breadcrumb
+      <FRAME> [16x16] arrow-left
+        <VECTOR> [9x9] Vector
+      [TEXT] '申请看板 / 文书准备 / 个人陈述' font=Noto Sans SC/400/13
+    <FRAME> [1344x69] Workspace/Title
+      <FRAME> [448x69] Title/Copy
+        [TEXT] '让你的经历，成为有说服力的表达。' font=Noto Sans SC/700/28
+        [TEXT] '林予安 · UCL · MSc Human-Computer Interaction · 2027 秋季' font=Noto Sans SC/400/14
+      <FRAME> [211x42] Workspace/Actions
+        <FRAME> [92x42] Button/secondary
+          [TEXT] '导出文书' font=Noto Sans SC/700/14
+        <FRAME> [107x42] Button/primary
+          <FRAME> [18x18] sparkles
+            <VECTOR> [15x15] Vector
+          [TEXT] 'AI 润色' font=Noto Sans SC/700/14
+    <FRAME> [1344x48] Notice/Information
+      <FRAME> [16x16] info
+        <VECTOR> [13x13] Vector
+      [TEXT] '第 5 阶段示例：前四阶段已完成。当前是中文构思稿 V1，V2 为 AI 润色预览；本页静态展示，不含真实编辑、保存或生成交互。' font=Noto Sans SC/400/12
+  <FRAME> [1440x1070] Workspace/Body
+    <FRAME> [1040x1030] Editor/Main
+      <FRAME> [1040x56] Editor/Controls
+        <FRAME> [207x24] Editor/Mode tabs
+          [TEXT] '原文 / AI 润色对比' font=Noto Sans SC/700/14
+          [TEXT] '仅原文编辑' font=Noto Sans SC/400/14
+        [TEXT] '中文构思 · 全文润色' font=Noto Sans SC/400/12
+      <FRAME> [1040x958] Editor/Columns
+        <FRAME> [511x842] Editor/Textarea
+          <FRAME> [463x28] Document/Heading
+            [TEXT] '原文 · V1' font=Noto Sans SC/700/14
+            <FRAME> [80x28] Badge/done
+              [TEXT] '✓ 当前版本' font=Noto Sans SC/700/12
+          <RECTANGLE> [463x1] Divider/Rule
+          [TEXT] '个人陈述 · 中文构思稿' font=Noto Sans SC/700/18
+          [TEXT] '在校园无障碍导航项目中，我开始思考技术是否真的满足了使用者的需要。我学习计算机科学与技术，过去关注的是功能能不能实现。参与用户访谈和可用性测试后，我发现，功能可用并不意味着每个人都能顺利使用。' font=Noto Sans SC/400/14
+          [TEXT] '在这个项目中，我负责整理访谈问题、记录使用反馈，并和团队讨论导航流程中的困难。不同使用者对路径和信息提示的理解并不一样。我尝试从他们的描述中找出共同问题，再将这些问题转化成团队可以讨论的设计建议。' font=Noto Sans SC/400/14
+          [TEXT] '后来，我在为期三个月的产品研究实习中参与了十二位用户的访谈。我将反馈归为三类体验问题，并与设计师讨论处理顺序。这段经历让我意识到，研究不只是收集意见，更重要的是用清晰的方法解释问题，并帮助团队作出判断。' font=Noto Sans SC/400/14
+          [TEXT] '我也看到自己还有不足。面对不同的研究方法，我还不能总是说明为什么某一种方法更合适。我希望进一步学习研究设计、交互原型和评估方法，把计算机背景与对人的理解连接起来，而不是只依赖个人直觉。' font=Noto Sans SC/400/14
+          [TEXT] '因此，我计划申请 UCL 的 MSc Human-Computer Interaction。我希望在正式提交前进一步核对课程设置与研究方向，结合自己的无障碍导航经历，明确我能够参与和贡献的学习主题。' font=Noto Sans SC/400/14
+          [TEXT] '未来，我希望从事关注数字无障碍的用户研究工作，让更多人能够平等地使用数字产品。硕士学习对我而言，是从功能实现走向系统理解用户的一步。我希望把严谨的研究方法带回真实的产品实践中。' font=Noto Sans SC/400/14
+          <RECTANGLE> [463x1] Divider/Rule
+          <FRAME> [463x20] Document/Status
+            [TEXT] '574 字 · 6 段' font=Noto Sans SC/400/12
+            [TEXT] '14:10 已保存' font=Noto Sans SC/400/12
+        <FRAME> [513x958] Editor/AI preview
+          <FRAME> [465x28] Document/Heading
+            [TEXT] 'AI 润色 · V2' font=Noto Sans SC/700/14
+            <FRAME> [71x28] Badge/active
+              [TEXT] '◐ 待采纳' font=Noto Sans SC/700/12
+          <RECTANGLE> [465x1] Divider/Rule
+          [TEXT] '个人陈述 · 中文构思稿' font=Noto Sans SC/700/18
+          [TEXT] '校园无障碍导航项目改变了我理解技术的方式。作为计算机科学与技术专业的学生，我曾把“实现功能”视为主要目标；而用户访谈与可用性测试让我认识到，技术上的可用，并不等于使用体验上的可达。这一转变成为我探索人机交互的起点。' font=Noto Sans SC/400/14
+          [TEXT] '在项目中，我负责准备访谈问题、记录反馈，并参与分析导航流程中的使用困难。面对使用者对路径与提示信息的不同理解，我尝试从具体描述中提炼共同问题，将用户需求转化为可讨论的设计建议。这让我开始学习在技术约束与真实需求之间建立联系。' font=Noto Sans SC/400/14
+          [TEXT] '这份兴趣在三个月的产品研究实习中进一步深化。我参与了十二位用户的访谈，将反馈归纳为三类体验问题，并与设计师讨论优先级。我逐渐理解，用户研究的价值不止于呈现意见，更在于通过可解释的方法，为产品决策提供依据。' font=Noto Sans SC/400/14
+          [TEXT] '与此同时，实践也暴露了我的方法论局限：我能够发现问题，却还需要更有说服力地说明研究方法的选择依据。我希望系统学习研究设计、交互原型与评估方法，在计算机训练的基础上，建立更严谨的以人为中心的思考方式。' font=Noto Sans SC/400/14
+          [TEXT] '基于这一目标，我计划申请 UCL 的 MSc Human-Computer Interaction。在核对课程与研究方向后，我将进一步明确项目与自身经历的连接，围绕数字无障碍形成更聚焦的学习计划，而非泛泛地表达对交叉学科的兴趣。' font=Noto Sans SC/400/14
+          [TEXT] '长期而言，我希望成为关注数字无障碍的用户研究者，帮助团队构建更包容的数字产品。对我来说，硕士学习不仅是知识的拓展，更是从实现功能走向理解人的系统训练。我期待以严谨的研究回应真实的使用需求。' font=Noto Sans SC/400/14
+          <RECTANGLE> [465x1] Divider/Rule
+          <FRAME> [465x20] Document/Status
+            [TEXT] '628 字 · 6 段' font=Noto Sans SC/400/12
+            [TEXT] '基于 V1 生成' font=Noto Sans SC/400/12
+          <FRAME> [134x42] Button/primary
+            [TEXT] '采纳为当前版本' font=Noto Sans SC/700/14
+    <FRAME> [280x968] Workspace/Sidebar
+      <FRAME> [280x367] Card/Surface
+        [TEXT] '润色设置' font=Noto Sans SC/700/18
+        <FRAME> [232x74] Input/default
+          [TEXT] '本次目标' font=Noto Sans SC/700/13
+          <FRAME> [232x44] Input/Control
+            [TEXT] '逻辑与表达优化 ⌄' font=Noto Sans SC/400/14
+        <FRAME> [232x126] Input/default
+          [TEXT] '补充指令' font=Noto Sans SC/700/13
+          <FRAME> [232x96] Input/Control
+            [TEXT] '保留真实经历与个人语气，不新增数据；突出对数字无障碍的兴趣。' font=Noto Sans SC/400/14
+        [TEXT] 'AI 仅辅助表达，事实与最终提交内容由你确认。' font=Noto Sans SC/400/12
+      <FRAME> [280x368] Card/Surface
+        [TEXT] '版本历史' font=Noto Sans SC/700/18
+        <FRAME> [232x108] Version/Current
+          <FRAME> [208x28] Version/Title
+            [TEXT] 'V1 · 手动保存' font=Noto Sans SC/700/14
+            <FRAME> [59x28] Badge/active
+              [TEXT] '◐ 当前' font=Noto Sans SC/700/12
+          [TEXT] '10.16 14:10 · 林予安' font=Noto Sans SC/400/12
+          [TEXT] '完整中文构思稿' font=Noto Sans SC/400/12
+        <FRAME> [232x76] Version/Preview
+          [TEXT] 'V2 · AI 润色预览' font=Noto Sans SC/700/14
+          [TEXT] '10.16 14:18 · 待采纳' font=Noto Sans SC/400/12
+          [TEXT] '查看预览 →' font=Noto Sans SC/400/12
+        <RECTANGLE> [232x1] Divider/Rule
+        [TEXT] '采纳后生成新版本，不覆盖历史。恢复旧版前需再次确认。' font=Noto Sans SC/400/12
+      <FRAME> [280x193] Card/Surface
+        [TEXT] '本次修改摘要' font=Noto Sans SC/700/18
+        [TEXT] '① 串联项目与申请动机' font=Noto Sans SC/400/13
+        [TEXT] '② 强化个人职责与方法反思' font=Noto Sans SC/400/13
+        [TEXT] '③ 未新增数据与院校事实' font=Noto Sans SC/400/13

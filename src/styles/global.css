@@ -1,0 +1,235 @@
+:root {
+  --color-bg: #f9f9f7;
+  --color-white: #ffffff;
+  --color-text: #1f2937;
+  --color-muted: #6b7280;
+  --color-brown: #593c1e;
+  --color-yellow: #f9d048;
+  --color-cream: #fff8df;
+  --color-border: #e5e7eb;
+  --color-idle: #f3f4f6;
+  --header-h: 80px;
+  --page-pad: 48px;
+  --el-color-primary: #f9d048;
+  --el-color-primary-light-3: #fbe07a;
+  --el-color-primary-light-5: #fce9a4;
+  --el-color-primary-light-7: #fdf2c9;
+  --el-color-primary-light-8: #fef6dc;
+  --el-color-primary-light-9: #fffaf0;
+  --el-color-primary-dark-2: #e0bb3e;
+  --el-font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --el-border-radius-base: 6px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.page {
+  min-height: 100vh;
+  background: var(--color-bg);
+  display: flex;
+  flex-direction: column;
+}
+
+.page-body {
+  flex: 1;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 42px;
+  padding: 0 18px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.7;
+  cursor: pointer;
+  background: transparent;
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: var(--color-yellow);
+  color: var(--color-brown);
+  border-color: transparent;
+}
+
+.btn-primary:hover:not(:disabled) {
+  filter: brightness(0.97);
+}
+
+.btn-secondary {
+  background: var(--color-white);
+  color: var(--color-brown);
+  border-color: var(--color-border);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: #fcfcfb;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--color-muted);
+  height: auto;
+  padding: 0;
+  font-weight: 400;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.7;
+  white-space: nowrap;
+}
+
+.badge-done {
+  background: var(--color-brown);
+  color: #fff;
+}
+
+.badge-active {
+  background: var(--color-cream);
+  color: var(--color-brown);
+}
+
+.badge-idle {
+  background: var(--color-idle);
+  color: var(--color-muted);
+}
+
+.notice {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  background: var(--color-cream);
+  border-radius: 6px;
+  padding: 14px;
+  color: var(--color-brown);
+  font-size: 12px;
+}
+
+.notice img {
+  flex: none;
+  margin-top: 1px;
+}
+
+.card {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+}
+
+.field-label {
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.muted {
+  color: var(--color-muted);
+}
+
+.el-drawer__body,
+.el-dialog__body {
+  padding: 0;
+}
+
+.el-drawer {
+  --el-drawer-padding-primary: 0;
+}
+
+.el-overlay {
+  background-color: rgba(31, 41, 55, 0.38);
+}
+
+.el-input__wrapper,
+.el-textarea__inner,
+.el-select__wrapper {
+  min-height: 44px;
+  border-radius: 6px !important;
+  box-shadow: 0 0 0 1px var(--color-border) inset !important;
+}
+
+.el-input__wrapper.is-focus,
+.el-select__wrapper.is-focused,
+.el-textarea__inner:focus {
+  box-shadow: 0 0 0 1px var(--color-yellow) inset !important;
+}
+
+.el-textarea__inner {
+  padding: 10px 12px;
+  font-family: inherit;
+}
+
+.el-form-item__label {
+  font-weight: 700;
+  color: var(--color-text);
+  font-size: 13px;
+}
+
+.el-table {
+  --el-table-header-bg-color: #f7f7f5;
+  --el-table-header-text-color: var(--color-muted);
+  --el-table-text-color: var(--color-text);
+  --el-table-border-color: var(--color-border);
+  font-size: 14px;
+}
+
+.el-table th.el-table__cell {
+  font-weight: 400;
+  font-size: 12px;
+}
+
+.el-message {
+  font-family: inherit;
+}
