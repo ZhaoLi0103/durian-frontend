@@ -21,6 +21,7 @@ watch(
 
 function reset() {
   Object.assign(form, props.profile || {})
+  emit('update:modelValue', false)
 }
 
 async function save() {
